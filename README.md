@@ -1,19 +1,9 @@
 # Fluffy Bubble Kart — 毛茸茸小分队大奖赛
 
 [![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
-[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/OWNER/REPO/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
-[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/OWNER/REPO/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/ccusaxtug-ship-it/fluffy-bubble-kart/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/ccusaxtug-ship-it/fluffy-bubble-kart/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
-> Before pushing: replace `OWNER` and `REPO` in the two badge URLs above
-> with the GitHub owner and repository name of this repo (no placeholders
-> may remain). GitHub About for this repo: website
-> `https://make.fun/bounty/best-kart-racer-game-20261222-1600`, topic
-> `makefun`.
-
-A complete, original kart racer that runs offline in a desktop browser from
-static files. You drive the pink bubble kart **#8953** of the Fluffy Squad
-(毛茸茸小分队) against 7 AI fluffy racers over 3 laps. Entered in the
-[make.fun kart racer bounty](https://make.fun/bounty/best-kart-racer-game-20261222-1600).
 
 ## Play
 
