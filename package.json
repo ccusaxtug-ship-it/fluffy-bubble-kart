@@ -1,0 +1,8 @@
+{
+  "name": "fluffy-bubble-kart",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Fluffy Bubble Kart - original kart racer for make.fun bounty",
+  "license": "MIT"
+}
